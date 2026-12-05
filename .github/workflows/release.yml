@@ -31,7 +31,7 @@ concurrency:
 
 jobs:
   release:
-    uses: kootru-repo/trust-ratchet/.github/workflows/release.yml@5a7c8843fdd1db81150b85dfcb093a46979778dd # v0.2.1
+    uses: kootru-repo/trust-ratchet/.github/workflows/release.yml@36c6d4dd93800ad58321d80e5e943bd02ca03456 # v0.3.0
     with:
       tag: ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.ref_name }}
       dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.rehearse }}
